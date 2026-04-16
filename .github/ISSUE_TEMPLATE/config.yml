@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: NixxTech Engineering Standards
+    url: https://github.com/NixxTech/shared-configs/blob/main/standards/CONTRIBUTING.md
+    about: Read the full contributing guide before opening an issue.
